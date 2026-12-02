@@ -1,3 +1,26 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/ci/coffeeinit/geofence?workflow=ci.yml&variant=secondary&size=sm&mode=dark" />
+    <img alt="CI status" src="https://shieldcn.dev/github/ci/coffeeinit/geofence?workflow=ci.yml&variant=secondary&size=sm&mode=light" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/release/coffeeinit/geofence?variant=secondary&size=sm&mode=dark" />
+    <img alt="Latest release" src="https://shieldcn.dev/github/release/coffeeinit/geofence?variant=secondary&size=sm&mode=light" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/license/coffeeinit/geofence?variant=secondary&size=sm&mode=dark" />
+    <img alt="License" src="https://shieldcn.dev/github/license/coffeeinit/geofence?variant=secondary&size=sm&mode=light" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/coffeeinit/geofence?variant=secondary&size=sm&mode=dark" />
+    <img alt="GitHub stars" src="https://shieldcn.dev/github/stars/coffeeinit/geofence?variant=secondary&size=sm&mode=light" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/last-commit/coffeeinit/geofence?variant=secondary&size=sm&mode=dark" />
+    <img alt="Last commit" src="https://shieldcn.dev/github/last-commit/coffeeinit/geofence?variant=secondary&size=sm&mode=light" />
+  </picture>
+</p>
+
 # geofence
 
 Geofence event engine in pure Rust. Feed it position streams, get **enter**,
