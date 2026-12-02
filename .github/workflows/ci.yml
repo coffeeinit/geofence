@@ -11,15 +11,25 @@ env:
 jobs:
   test:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
-      - name: Use the published geoidx (the sibling path only exists on the dev machine)
-        run: sed -i 's|, path = "../geoidx"||' Cargo.toml
+
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: clippy, rustfmt
-      - run: cargo fmt --check
-      - run: cargo clippy --all-targets -- -D warnings
-      - run: cargo test
-      - run: cargo test --features serde
-      - run: cargo build --examples
+
+      - name: Format check
+        run: cargo fmt --check
+
+      - name: Clippy
+        run: cargo clippy --all-targets -- -D warnings
+
+      - name: Tests
+        run: cargo test
+
+      - name: Tests with Serde
+        run: cargo test --features serde
+
+      - name: Build examples
+        run: cargo build --examples
