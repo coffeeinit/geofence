@@ -1,0 +1,27 @@
+[package]
+name = "geofence"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT"
+authors = ["Jana"]
+repository = "https://github.com/coffeeinit/geofence"
+homepage = "https://github.com/coffeeinit/geofence"
+documentation = "https://docs.rs/geofence"
+readme = "README.md"
+description = "Geofence event engine in pure Rust: feed position streams, get enter / exit / dwell events for circle, rectangle and polygon zones. Built on geoidx."
+keywords = ["geofence", "geospatial", "gps", "tracking", "events"]
+categories = ["science::geo", "algorithms"]
+
+[features]
+default = []
+# Derive serde Serialize/Deserialize for Zone, Shape, Event and EventKind.
+serde = ["dep:serde", "geoidx/serde"]
+
+[dependencies]
+geoidx = { version = "0.1.0", path = "../geoidx" }
+serde = { version = "1", features = ["derive"], optional = true }
+
+[profile.release]
+lto = true
+codegen-units = 1
